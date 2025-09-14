@@ -1,0 +1,16 @@
+﻿PMCode,Operator,PlanTestDate,PrdDuration,Status
+PM05013,Operator A,2025-09-06,2,exist
+PM05003,Operator A,2025-09-05,3.75,exist
+PM05003,Operator A,2025-09-07,5,exist
+PM05003,Operator A,2025-09-06,4.5,exist
+PM05003,Operator A,2025-09-07,2,exist
+PM05005,Operator A,2025-09-05,3,exist
+PM05007,Operator B,2025-09-06,6.5,exist
+PM05011,Operator B,2025-09-07,6,exist
+PM05013,Operator A,2025-09-08,6,exist
+PM05005,Operator B,2025-09-08,5,exist
+PM05013,Operator B,2025-09-09,6,exist
+PM05002,Operator A,2025-09-09,3.4,exist
+PM05005,Operator B,2025-09-05,5,exist
+PM05002,Operator A,2025-09-09,3.4,exist
+PM05005,Operator B,2025-09-08,2,propose
